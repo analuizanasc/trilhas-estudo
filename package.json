@@ -1,0 +1,20 @@
+{
+  "name": "advantage-test",
+  "version": "1.0.0",
+  "description": "Advantage online shopping website tests",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress open"
+  },
+  "author": "Ana Luiza Nascimento",
+  "license": "MIT",
+  "devDependencies": {
+    "@faker-js/faker": "^7.6.0",
+    "cypress": "^12.1.0",
+    "faker": "^5.5.3",
+    "gerador-validador-cpf": "^5.0.2"
+  },
+  "dependencies": {
+    "fake-address-generator": "^1.1.0"
+  }
+}
